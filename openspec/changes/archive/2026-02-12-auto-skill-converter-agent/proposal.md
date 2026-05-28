@@ -15,7 +15,7 @@ Current users who have an existing generic agent skill still need to manually ad
 ## Capabilities
 
 ### New Capabilities
-- `skill-converter-agent`: Convert a generic skill package into a Skill Runner AutoSkill package by patching `SKILL.md` and generating required `assets` contracts.
+- `autoskill-converter`: Convert a generic skill package into a Skill Runner AutoSkill package by patching `SKILL.md` and generating required `assets` contracts.
 
 ### Modified Capabilities
 - None.

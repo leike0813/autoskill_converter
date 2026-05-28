@@ -1,4 +1,4 @@
-# skill-converter-agent Specification
+# autoskill-converter Specification
 
 ## Purpose
 定义 converter skill 的输入接受、interactive 决策流和 agent 驱动转换约束。

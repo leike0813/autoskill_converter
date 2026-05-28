@@ -9,7 +9,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "references" / "Skill-Runner"))
-sys.path.append(str(ROOT / "skill-converter-agent" / "scripts"))
+sys.path.append(str(ROOT / "autoskill-converter" / "scripts"))
 
 from embedded_skill_package_validator import EmbeddedSkillPackageValidator  # noqa: E402
 from server.services.skill.skill_package_validator import SkillPackageValidator  # type: ignore[import-not-found]  # noqa: E402

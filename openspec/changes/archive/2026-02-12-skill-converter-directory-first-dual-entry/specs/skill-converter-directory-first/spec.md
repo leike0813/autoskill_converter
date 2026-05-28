@@ -1,7 +1,7 @@
 ## ADDED Requirements
 
 ### Requirement: 目录原地改造是主入口
-`skill-converter-agent` MUST 以“目标 skill 根目录”作为主输入入口，并在该目录中直接完成转换。
+`autoskill-converter` MUST 以“目标 skill 根目录”作为主输入入口，并在该目录中直接完成转换。
 
 #### Scenario: 交互式调用目录模式
 - **WHEN** 用户在 Agent 工具中指定一个 skill 根目录

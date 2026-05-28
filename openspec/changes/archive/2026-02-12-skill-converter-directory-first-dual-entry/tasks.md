@@ -1,6 +1,6 @@
 ## 1. 目录优先流程重构
 
-- [x] 1.1 重写 `skills/skill-converter-agent/SKILL.md`，明确“目录输入”为主流程（中文）
+- [x] 1.1 重写 `skills/autoskill-converter/SKILL.md`，明确“目录输入”为主流程（中文）
 - [x] 1.2 在 `SKILL.md` 中补齐任务类型判断标准（直接返回 / 产出文件 / 修改文件）
 - [x] 1.3 在 `SKILL.md` 中补齐可转换性判定标准（三分类）与判定依据输出要求
 - [x] 1.4 明确 `not_convertible` 分支立即中止且仅返回失败原因
@@ -32,6 +32,6 @@
 
 ## 6. 文档同步
 
-- [x] 6.1 更新 `skills/skill-converter-agent/SKILL.md`（中文完整版）
+- [x] 6.1 更新 `skills/autoskill-converter/SKILL.md`（中文完整版）
 - [x] 6.2 同步更新相关 docs（若涉及调用方式变化，当前无额外 docs 受影响）
 - [x] 6.3 更新本 change 勾选状态并通过 OpenSpec 校验

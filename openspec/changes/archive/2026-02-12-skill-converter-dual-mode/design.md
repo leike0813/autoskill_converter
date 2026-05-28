@@ -1,6 +1,6 @@
 ## Context
 
-`skill-converter-agent` is currently usable inside Skill-Runner flows, but its I/O contract is biased to run-time artifacts (`zip` input + `run_dir` outputs). That makes normal interactive agent usage less ergonomic for users who already have a local skill directory and want to iteratively decide conversion details.
+`autoskill-converter` is currently usable inside Skill-Runner flows, but its I/O contract is biased to run-time artifacts (`zip` input + `run_dir` outputs). That makes normal interactive agent usage less ergonomic for users who already have a local skill directory and want to iteratively decide conversion details.
 
 This change upgrades the converter to a dual-mode architecture:
 - Interactive-first local directory mode (primary for human-in-the-loop usage)

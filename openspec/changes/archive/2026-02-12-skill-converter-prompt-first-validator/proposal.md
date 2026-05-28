@@ -4,7 +4,7 @@ The current converter implementation is too script-heavy and underuses the LLM's
 
 ## What Changes
 
-- Refactor `skill-converter-agent` to a prompt-first architecture:
+- Refactor `autoskill-converter` to a prompt-first architecture:
   - semantic analysis and conversion decisions are defined in `SKILL.md`
   - conversion execution is agent-led instead of script-led
 - Remove conversion scripts that currently perform rule-based transformation logic.
@@ -26,8 +26,8 @@ The current converter implementation is too script-heavy and underuses the LLM's
 
 ## Impact
 
-- `skills/skill-converter-agent/SKILL.md` becomes the primary conversion logic contract.
-- `skills/skill-converter-agent/scripts/` is reduced to one final validator script plus embedded validator module.
+- `skills/autoskill-converter/SKILL.md` becomes the primary conversion logic contract.
+- `skills/autoskill-converter/scripts/` is reduced to one final validator script plus embedded validator module.
 - Existing converter script tests are replaced by prompt-first flow and validator contract tests.
 - Documentation for converter usage and validation behavior must be updated.
 

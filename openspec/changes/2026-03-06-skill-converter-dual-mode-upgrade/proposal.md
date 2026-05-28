@@ -1,6 +1,6 @@
 ## Why
 
-`skill-converter-agent` 当前实现基于“自动执行优先”的历史假设，尚未完整吸收 Skill-Runner 近期的双模式（`auto` / `interactive`）与契约更新。  
+`autoskill-converter` 当前实现基于“自动执行优先”的历史假设，尚未完整吸收 Skill-Runner 近期的双模式（`auto` / `interactive`）与契约更新。  
 现状存在三类问题：
 
 1. 转换流程中缺少对 `auto` 与 `interactive` 的独立适配性评估，难以稳定决定目标 `execution_modes`。
@@ -35,12 +35,12 @@
 ## Impact
 
 - 影响 specs：
-  - `skill-converter-agent`
+  - `autoskill-converter`
   - `skill-converter-prompt-first`
   - `skill-converter-dual-mode`
   - `skill-converter-directory-first`
 - 影响实现：
-  - `skill-converter-agent/SKILL.md`
-  - `skill-converter-agent/assets/runner.json`
-  - `skill-converter-agent/scripts/embedded_skill_package_validator.py`
-  - `skill-converter-agent/references/*`
+  - `autoskill-converter/SKILL.md`
+  - `autoskill-converter/assets/runner.json`
+  - `autoskill-converter/scripts/embedded_skill_package_validator.py`
+  - `autoskill-converter/references/*`

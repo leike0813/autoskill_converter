@@ -1,15 +1,15 @@
 ## 1. OpenSpec Deltas
 
 - [x] 1.1 新增 change 元数据（proposal/design/tasks/.openspec.yaml）
-- [x] 1.2 为 `skill-converter-agent` 增加双模式评估与同源契约要求
+- [x] 1.2 为 `autoskill-converter` 增加双模式评估与同源契约要求
 - [x] 1.3 为 `skill-converter-prompt-first` 增加“独立模式评估先于转换决策”的要求
 - [x] 1.4 为 `skill-converter-dual-mode` 增加 execution_modes 生成规则与目录模式 zip 产物约束
 - [x] 1.5 为 `skill-converter-directory-first` 增加“目录模式也产出 zip”的要求
 
 ## 2. Skill Implementation
 
-- [x] 2.1 重写 `skill-converter-agent/SKILL.md` 为双评估驱动流程
-- [x] 2.2 修正 `skill-converter-agent/assets/runner.json` prompt 文案并对齐双模式语义
+- [x] 2.1 重写 `autoskill-converter/SKILL.md` 为双评估驱动流程
+- [x] 2.2 修正 `autoskill-converter/assets/runner.json` prompt 文案并对齐双模式语义
 - [x] 2.3 升级 `embedded_skill_package_validator.py` 到同源行为（execution_modes + engine policy + meta-schema + YAML）
 - [x] 2.4 保持转换器输出字段契约不变
 

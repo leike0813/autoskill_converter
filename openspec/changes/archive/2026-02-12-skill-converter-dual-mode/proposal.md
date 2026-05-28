@@ -4,7 +4,7 @@ The current converter implementation is tightly shaped around Skill-Runner run i
 
 ## What Changes
 
-- Upgrade `skill-converter-agent` to support both input modes:
+- Upgrade `autoskill-converter` to support both input modes:
   - direct source skill directory mode (interactive-first)
   - zip package mode (Skill-Runner compatible)
 - Refactor conversion logic into a shared core module used by both modes, avoiding duplicated behavior.

@@ -1,5 +1,5 @@
 ---
-name: skill-converter-agent
+name: autoskill-converter
 description: Transform an ordinary skill that conforms to the Open Agent Skills specification into an AutoSkill package with input/output/execution contracts. Use this skill when you need to convert an ordinary Skill into an executable business package for Skill-Runner or Zotero-Agents, or to normalize the input/output of other skills.
 ---
 

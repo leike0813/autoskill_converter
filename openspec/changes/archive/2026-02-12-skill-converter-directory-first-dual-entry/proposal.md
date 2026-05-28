@@ -1,6 +1,6 @@
 ## 为什么要做
 
-当前 `skill-converter-agent` 的定位仍偏向“为 Skill-Runner 自动执行而设计”。  
+当前 `autoskill-converter` 的定位仍偏向“为 Skill-Runner 自动执行而设计”。  
 你现在明确的新目标是：
 
 1. 首先把它作为一个普通 Agent Skill 来用：用户在 Codex/Gemini CLI 里通过 Prompt 调用，并指定一个**现有 Skill 根目录**，Agent 直接在该目录内改造。
@@ -28,12 +28,12 @@
 
 ### 修改能力
 
-- `skill-converter-agent` 从“zip 输入驱动”调整为“目录输入驱动，zip 仅包装”。
+- `autoskill-converter` 从“zip 输入驱动”调整为“目录输入驱动，zip 仅包装”。
 
 ## 影响范围
 
-- `skills/skill-converter-agent/SKILL.md`（核心重写，中文扩展）
-- `skills/skill-converter-agent/assets/parameter.schema.json`（入口参数收敛）
-- `skills/skill-converter-agent/assets/runner.json`（包装执行流程说明）
-- `skills/skill-converter-agent/scripts/`（保留验证脚本，新增/复用解包打包包装脚本）
+- `skills/autoskill-converter/SKILL.md`（核心重写，中文扩展）
+- `skills/autoskill-converter/assets/parameter.schema.json`（入口参数收敛）
+- `skills/autoskill-converter/assets/runner.json`（包装执行流程说明）
+- `skills/autoskill-converter/scripts/`（保留验证脚本，新增/复用解包打包包装脚本）
 - 对应单元测试与集成测试

@@ -1,6 +1,6 @@
 ## 1. Prompt-First Workflow Refactor
 
-- [x] 1.1 Rewrite `skills/skill-converter-agent/SKILL.md` into staged conversion flow (parse -> classify -> decide -> convert -> validate)
+- [x] 1.1 Rewrite `skills/autoskill-converter/SKILL.md` into staged conversion flow (parse -> classify -> decide -> convert -> validate)
 - [x] 1.2 Encode fixed three-state classification in instructions (`not_convertible`, `convertible_with_constraints`, `ready_for_auto`)
 - [x] 1.3 Define explicit mode policy in `SKILL.md` for interactive confirmation vs auto progression
 - [x] 1.4 Ensure `not_convertible` branch halts and returns failure reason only
@@ -8,7 +8,7 @@
 ## 2. Script Scope Reduction
 
 - [x] 2.1 Remove conversion logic scripts (`convert_skill.py`, `converter_core.py`) from active skill execution path
-- [x] 2.2 Keep only final validator execution entry script in `skills/skill-converter-agent/scripts/`
+- [x] 2.2 Keep only final validator execution entry script in `skills/autoskill-converter/scripts/`
 - [x] 2.3 Ensure skill asset references no longer depend on removed conversion scripts
 
 ## 3. Embedded Validator Implementation

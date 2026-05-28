@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL_MD = ROOT / "skill-converter-agent" / "SKILL.md"
+SKILL_MD = ROOT / "autoskill-converter" / "SKILL.md"
 
 
 def test_skill_md_contains_dual_mode_assessment_sections() -> None:

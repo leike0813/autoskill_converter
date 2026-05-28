@@ -1,6 +1,6 @@
 ## Context
 
-The current `skill-converter-agent` implementation relies on multiple conversion scripts that perform deterministic rule-based transformation. This conflicts with the intended nature of an Agent skill, where semantic understanding and decision-making should primarily come from the LLM workflow defined in `SKILL.md`.
+The current `autoskill-converter` implementation relies on multiple conversion scripts that perform deterministic rule-based transformation. This conflicts with the intended nature of an Agent skill, where semantic understanding and decision-making should primarily come from the LLM workflow defined in `SKILL.md`.
 
 At the same time, conversion output must still satisfy strict Skill-Runner install contracts. Therefore, we need a prompt-first architecture with minimal scripting: conversion decisions and file generation are driven by `SKILL.md`, and scripts are only used for final contract validation.
 
@@ -98,7 +98,7 @@ Rationale:
 
 ## Migration Plan
 
-1. Rewrite `skills/skill-converter-agent/SKILL.md` to prompt-first staged conversion workflow.
+1. Rewrite `skills/autoskill-converter/SKILL.md` to prompt-first staged conversion workflow.
 2. Remove conversion logic scripts (`convert_skill.py`, `converter_core.py`).
 3. Add embedded validator module and final validator script.
 4. Update schemas and runner metadata to reflect validator-only scripting behavior.

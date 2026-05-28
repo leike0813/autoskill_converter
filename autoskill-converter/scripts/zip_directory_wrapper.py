@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Directory-first zip wrapper for skill-converter-agent."""
+"""Directory-first zip wrapper for autoskill-converter."""
 
 from __future__ import annotations
 
